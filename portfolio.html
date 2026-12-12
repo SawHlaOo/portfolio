@@ -176,6 +176,90 @@
       #lastp{
         margin-bottom: 20px;
       }
+
+      @media (max-width: 768px) {
+        #first,
+        #second,
+        #third {
+            min-height: auto;
+            padding: 64px 24px;
+            flex-direction: column;
+            gap: 40px;
+            text-align: center;
+        }
+
+        #intro1 {
+            font-size: clamp(2.5rem, 9vw, 4rem);
+        }
+
+        #intro2 {
+            font-size: clamp(1.25rem, 5vw, 1.75rem);
+        }
+
+        #imageMain {
+            max-width: 100%;
+            justify-content: center;
+        }
+
+        #imageSub {
+            margin-right: 12px;
+        }
+
+        #image1,
+        #image2 {
+            width: clamp(90px, 29vw, 150px);
+            height: auto;
+        }
+
+        #image3 {
+            width: clamp(150px, 52vw, 320px);
+            height: auto;
+            aspect-ratio: 320 / 500;
+        }
+
+        #image4,
+        #image5 {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            margin-right: 0;
+        }
+
+        #last {
+            align-self: auto;
+        }
+
+        #lastheader {
+            margin-bottom: 24px;
+            font-size: clamp(2.25rem, 8vw, 4rem);
+        }
+
+        #about p br {
+            display: none;
+        }
+      }
+
+      @media (max-width: 480px) {
+        #first,
+        #second,
+        #third {
+            padding: 48px 16px;
+            gap: 32px;
+        }
+
+        #image1 {
+            aspect-ratio: 150 / 230;
+        }
+
+        #image2 {
+            aspect-ratio: 150 / 245;
+        }
+
+        button {
+            width: 120px;
+            height: 44px;
+        }
+      }
     </style>
 
 </head>
